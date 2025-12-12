@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+    <script src="htmx.min.js"></script>
+</head>
+
+<body>
+
+<template   hx-get="templates/cabecalho.html"
+            hx-target="#cabecalho"
+            hx-trigger="load">
+</template>
+<template hx-get="templates/rodape.html" hx-target="#rodape" hx-trigger="load"></template>
+<template hx-get="templates/criminoso.html" hx-target="#crim1" hx-trigger="load"></template>
+<template hx-get="templates/body.html" hx-target="#body" hx-trigger="load"></template>
+
+<h2>Criminosos</h2>
+<table border="3" style="width: 50%;">
+    <tr>
+        <td id="crim1"></td>
+    </tr>
+</table>
+
+<div id="rodape">
+    
+</div>
+
+</body>
